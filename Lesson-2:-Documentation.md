@@ -1,4 +1,4 @@
-## Lesson 2.1) How should I develop my codebase?
+## 2.1) How should I develop my codebase?
  If you are joining a project with an already well-developed codebase, your freedom to design your project is somewhat limited. The file structure, programming languages, and dependencies are already established for you. Otherwise if you are going to be working on a new project with a blank repository, you're in luck! Here you have complete agency (with the consent of your team members) as to how the program will be designed and which languages will be used to create it. We suggest that you choose a language that you can develop quickly in, but one that is also open source to eliminate the possibility of versioning issues. For instance if you are choosing between developing in Python or Matlab, choose Python. Why? 
  1) It is an open-source programming language which makes it accessible and easy to update
  2) It has all the same functionality as matlab
@@ -41,7 +41,7 @@ If you do choose to use Python for your project, here are a few helpful steps fo
     - constants: capitalized with underscores e.g. `MY_CONSTANT`
   - commenting code
   
-# 2.3) Project Documentation Standards
+## 2.3) Project Documentation Standards
   - making a wiki page for weekly progress reports
   - maintaining a webpage for your project repository
   - including refernces and a page for further learning (curate research papers that have been helpful to your journey)
