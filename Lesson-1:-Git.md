@@ -3,4 +3,4 @@
 ## 1.3) Cloning your project repository
 ## 1.4) Pulling, editing, and pushing
 ## 1.5) Branching
-## 1.6) Merge Conflicts
+## 1.6) Merge conflicts
