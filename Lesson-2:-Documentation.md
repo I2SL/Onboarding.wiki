@@ -48,3 +48,21 @@ If you do choose to use Python for your project, here are a few helpful steps fo
   - making a wiki page for weekly progress reports
   - maintaining a webpage for your project repository
   - including refernces and a page for further learning (curate research papers that have been helpful to your journey)
+
+## 2.4) Conventions on Mathematical Notation
+
+When it comes to mathematical notation, the priority should always be to choose the notation that most cleanly expresses the theory underpinning your research. That said, we have established a few guidelines that should serve as first-pass when drafting manuscripts so that everyone in our lab is on the same page about the mathematical objects being defined.
+- where do differential elements go in integrals? In the beginning or at the end?
+- how should we represent vectors in general? bold face or with an overarrow?
+- how should we represent inner products? x^Ty, x dot y, <x,y>??
+- how should we represent haddamard product? (point-wise multiplication)
+- how should we represent array indexing? Subscripts? Square brackets?
+- How should we represent matrices? Upper-Case alphabetical (unbolded)
+- when do we use greek symbols? Generally for non-variable scalars, probability distribution parameters, 
+- Common probability letters:
+	- \mu denotes mean
+	- \Sigma denotes covariance matrix
+	- \sigma denotes standard deviation
+	- \sigma^2 denotes variance
+
+
