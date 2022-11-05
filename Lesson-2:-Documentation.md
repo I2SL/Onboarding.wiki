@@ -1,6 +1,6 @@
 ## Introduction
 
-## 2.1) How should I develop my codebase?
+## How should I develop my codebase?
 
 If you are joining a project with an already well-developed codebase, your freedom to design your project is somewhat limited. The file structure, programming languages, and dependencies are already established for you. Otherwise if you are going to be working on a new project with a blank repository, you're in luck! Here you have complete agency (with the consent of your team members) as to how the program will be designed and which languages will be used to create it. We suggest that you choose a language that you can develop quickly in, but one that is also open source to eliminate the possibility of versioning issues. For instance if you are choosing between developing in Python or Matlab, choose Python. Why? 
  1) It is an open-source programming language which makes it accessible and easy to update
@@ -36,20 +36,35 @@ If you do choose to use Python for your project, here are a few helpful steps fo
 - install PyCharm
 - Creating Conda environments
 
-## 2.2) Code Documentation standards
+## Project Documentation Standards
+  - making a wiki page for weekly progress reports
+  - maintaining a webpage for your project repository
+  - including refernces and a page for further learning (curate research papers that have been helpful to your journey)
+
+## Code Documentation standards
   - file organization
   - naming conventions:
     - variables: snake case e.g. `my_var`
     - class names: upper case camel e.g `MyClass`
     - constants: capitalized with underscores e.g. `MY_CONSTANT`
   - commenting code
-  
-## 2.3) Project Documentation Standards
-  - making a wiki page for weekly progress reports
-  - maintaining a webpage for your project repository
-  - including refernces and a page for further learning (curate research papers that have been helpful to your journey)
+    - function descriptions at head
+    - function input argument descriptions and accepted types at head
+    - function output descriptions and types at head
 
-## 2.4) Conventions on Mathematical Notation
+
+## Data Documentation standards
+
+If you are using a dataset for your work, you should cite the dataset and include the code that processes it in your project repository (even the code that does data cleaning/organization). 
+
+If you are creating your own dataset, then you should host it on an open source data platform and fill out the metadata fields thoroughly. Some free platforms for hosting your data include:
+
+- [Kaggle](https://www.kaggle.com/datasets)
+- [Dryad Data](https://datadryad.org/stash)
+
+These platforms will also give you a doi which you can cite in your manuscript so people can easily access your data.
+
+## Conventions on Mathematical Notation
 
 When it comes to mathematical notation, the priority should always be to choose the notation that most cleanly expresses the theory underpinning your research. That said, we have established a few guidelines that should serve as first-pass when drafting manuscripts so that everyone in our lab is on the same page about the mathematical objects being defined.
 - where do differential elements go in integrals? In the beginning or at the end?
