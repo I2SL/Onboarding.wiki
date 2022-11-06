@@ -392,4 +392,15 @@ A job-array :
 matlab "fprintf('Hello World from task %s, in job %s.\n', getenv('PBS_ARRAYID'), getenv('PBS_JOBID'));"
 ```
 
+## Running Matlab from the Cluster Terminal
+
+Running Matlab on the Cluster (with and without interactivity)
+
+The installation that gets run on the cluster is located at:
+
+/opt/Matlab2017A/bin/glnxa64/MATLAB
+
+When we call 'matlab' from the command line in the cluster terminal, we are implicitly running
+
+/opt/Matlab2017A/bin/glnxa64/MATLAB -nodisplay -c '1713@matlab.license.arizona.edu' -r "YOUR SCRIPT HERE"
 
