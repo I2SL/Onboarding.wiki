@@ -1,5 +1,16 @@
 ## I<sup>2</sup>SL computing cluster
 ## Accessing and interacting with the cluster
+open PuTTY ssh client
+
+
+        host name:             dhs.i2sl.optics.arizona.edu
+
+        port:                         22
+
+        Connection type:   SSH
+
+
+
 ## Submitting jobs to the cluster
 
 
