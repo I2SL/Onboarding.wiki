@@ -4,7 +4,7 @@ The lab's computing cluster is a valuable tool at your disposal for running comp
 - generating synthetic datasets
 - training neural networks
 
-Each CPU (node) in the cluster is outfitted with a GPU which enable one to quickly execute parallelizable operations (like matrix multiplies). The whole point of clusters is to reduce the time spent waiting for programs to terminate. In this lesson, we'll go over the basics for how to work with cluster.
+Each computing node in the cluster is outfitted with a GPU which enable one to quickly execute parallelizable operations (like matrix multiplies). The whole point of clusters is to reduce the time spent waiting for programs to terminate. In this lesson, we'll go over the basics for how to work with cluster.
 
 ## Creating a cluster profile
 Email the lab member in charge of maintaining the cluster (Jacob Trzaska as of 2022) asking them to make a user for you. 
