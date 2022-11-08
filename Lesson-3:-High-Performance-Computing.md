@@ -1,14 +1,21 @@
 ## I<sup>2</sup>SL computing cluster
+The lab's computing cluster is a valuable tool at your disposal for running computing intensive tasks that can be distributed over multiple computers. Some examples might include running several instances of the same program for
+
+## Creating a cluster profile
+- email Jacob Trzaska
+- make your password
+
 ## Accessing and interacting with the cluster
-open PuTTY ssh client
+install a SSH client
+- Windows [PuTTy](https://www.putty.org/)
+- open PuTTY ssh client
+```
+host name:         dhs.i2sl.optics.arizona.edu
+port:              22
+Connection type:   SSH
 
-
-        host name:             dhs.i2sl.optics.arizona.edu
-
-        port:                         22
-
-        Connection type:   SSH
-
+```
+   
 
 
 ## Submitting jobs to the cluster
