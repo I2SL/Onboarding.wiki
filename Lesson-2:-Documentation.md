@@ -40,7 +40,7 @@ If you do choose to use Python for your project, here are a few helpful steps fo
   - making a wiki page for weekly progress reports
   - maintaining a webpage for your project repository
   - including refernces and a page for further learning (curate research papers that have been helpful to your journey)
-  - doi s 
+  - [Zenodo](https://zenodo.org/)
 
 # Code Documentation standards
   - file organization
