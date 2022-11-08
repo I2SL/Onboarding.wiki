@@ -72,6 +72,7 @@ Congrats! You just wrote your first bash script!😄
 Variables can be instantiated and used elsewhere in the script by prepending a $ before the variable name. For example,
 ```
 #!/usr/bin/bash
+
 name="Fido"
 echo "Hi $name, it is nice to meet you!"
 ```
@@ -83,6 +84,7 @@ Hi Fido, it is nice to meet you!
 Positional arguments are ones that you may pass into the bash script when you run it
 ```
 #!/usr/bin/bash
+
 name=$1
 haircolor=$2
 flavor=$3
@@ -105,6 +107,43 @@ To assign a variable to the output of a function, bash requires that we wrap the
 myname=$(whoami)
 echo = "$myname"
 ```
+## Arithmetic and Boolean Operators
+
+See this article for a [list of basic unix operators](https://www.tutorialspoint.com/unix/unix-basic-operators.htm)
+
+## Conditionals
+You can also execute conditional logic in your shell script using the form
+```
+if [ conditional ]
+then
+    commands
+else
+    commands
+fi
+```
+
+Here's an example script
+```
+#!/usr/bin/bash
+
+# instantiate a couple variables for comparing
+a=10
+b=20
+
+if [ $a -gt $b ]
+then
+    echo "a > b"
+elif [ $a == $b ]
+then
+    echo "a and b are equal"
+else
+    echo "a < b"
+fi
+
+```
+It is critical that the conditional expressions be inside square braces with spaces around them, for example `[ $a == $b ]` is correct whereas, `[$a==$b]` is incorrect.
+
+
 ## Loops
 
 ### For-Loops
@@ -136,7 +175,7 @@ do
 done
 ```
 
-For more information, look at [how to instantiate and index bash arrays](https://opensource.com/article/18/5/you-dont-know-bash-intro-bash-arrays).
+Check out this article with [more information on for-loops](https://opensource.com/article/18/5/you-dont-know-bash-intro-bash-arrays).
 
 ### While-Loops
 Here are some examples of while-loops
@@ -149,25 +188,19 @@ Here are some examples of while-loops
 # ----------
 
 # loop over numbers in a range
-while $counter<10;
+counter=1
+factorial=1
+while [$counter<10];
 do
+    factorial=$(($factorial*$counter))
     echo $i
 done
 
 # ----------
 # EXAMPLE 2:
 # ----------
-
-# instantiate an array
-myArray=('shell' 'scripts' 'are' 'love')
-
-# loop over elements in the array
-for i in ${myArray[@]};
-do
-    echo $i
-done
 ```
-
+Check out this article with [more information on while-loops](https://www.cyberciti.biz/faq/bash-while-loop/).
 
 
 
