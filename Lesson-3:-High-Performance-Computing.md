@@ -48,7 +48,7 @@ You should see an output like `usr/bin/bash`. This will be necessary for telling
 To make a shell script, navigate to the desired directory in which you want the script to be saved. Then make and open the script in the [nano text editor](https://www.nano-editor.org/) by running the command,
 
 ```
-nano my_shell_script.sh
+nano myScript.sh
 ```
 
 Now you are editing contents of the shell script. We must start every script with the proper *shebang* - the first line in the script prefixed by #! that tells our computer which interpreter to run on the text that follows. Your first line should be  whatever you saw when you ran `bash which`, likely 
@@ -56,9 +56,51 @@ Now you are editing contents of the shell script. We must start every script wit
 ```
 #!/usr/bin/bash
 ```
+Lets make a simple HelloWorld program by adding the line 
+```
+echo "Hello World!"
+```
+Press `ctrl + X` to exit nano. It will ask if you want to save so press `Y` for yes. Now that we're back in the terminal we'll run the shell script with
+```
+bash myScript.sh
+```
 
 
-Some useful concepts:
+## Variables
+Variables can be instantiated and used elsewhere in the script by prepending a $ before the variable name. For example,
+```
+#!/usr/bin/bash
+name=myName
+echo "Hi $name, it is nice to meet you!"
+```
+## Positional Arguments
+Positional arguments are ones that you may pass into the bash script when you run it
+```
+#!/usr/bin/bash
+name=$1
+haircolor=$2
+flavor=$3
+
+echo "Hi! I'm $name, I have $haircolor hair, and my favorite icecream is $flavor."
+```
+Then when we run this shell script, we can execute the following in the terminal,
+```
+bash myScript.sh "Fido" "brown" "plum"
+```
+
+## Assigning Function Outputs
+To assign a variable to the output of a function, bash requires that we wrap the function with the syntax `$(...)`. For example, the script below assigns the output of the `whoami` function to the variable `myname` and prints the variable.
+```
+#!/usr/bin/bash
+myname=$(whoami)
+echo = "$myname"
+```
+
+## Loops
+
+
+
+
 
 ```
 #!/usr/bin/bash
