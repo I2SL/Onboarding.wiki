@@ -107,7 +107,7 @@ To assign a variable to the output of a function, bash requires that we wrap the
 myname=$(whoami)
 echo = "$myname"
 ```
-## Arithmetic and Boolean Operators
+## Arithmetic, Comparative, and Boolean Operators
 
 See this article for a [list of basic unix operators](https://www.tutorialspoint.com/unix/unix-basic-operators.htm)
 
