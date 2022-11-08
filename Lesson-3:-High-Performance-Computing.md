@@ -1,5 +1,5 @@
 ## Introduction
-I<sup>2</sup>SL computing cluster is a valuable tool at your disposal for running computationally intensive tasks that can be distributed over multiple computers. Some examples use cases include:
+The I<sup>2</sup>SL computing cluster is a valuable tool at your disposal for running computationally intensive tasks that can be distributed over multiple computers. Some examples use cases include:
 - running several instances of the same program with different input parameters (e.g. parameter scans)
 - generating synthetic datasets
 - training neural networks
