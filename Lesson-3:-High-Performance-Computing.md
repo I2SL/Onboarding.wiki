@@ -35,7 +35,7 @@ rm -r my_directory # recursively removes all files in the directory and the dire
 echo "hello world" # prints 'hello world'
 ```
 
-# Writing shell scripts for task automation
+# Writing Shell Scripts for Task Automation
 
 In this section, we will walk through how to write a shell script. A shell script is essentially a series of terminal commands that you can execute by calling the script. The advantage of writing these scripts is that you don't have to re-type the same set of commands every time you want to perform a certain task. Also your bash scripts can include variables, conditionals, and loops which can be very helpful. This youtube tutorial on [writing bash scripts](https://www.youtube.com/watch?v=PPQ8m8xQAs8) is another great resource that goes into more extensive details with examples.
 
@@ -57,6 +57,30 @@ Now you are editing contents of the shell script. We must start every script wit
 #!/usr/bin/bash
 ```
 
+
+Some useful concepts:
+
+```
+#!/usr/bin/bash
+# start with the right shebang!
+
+# setting variables
+name=daddy
+
+# to use variables, append the $-sign in front of the variable name
+echo "my name is $name"
+
+# returning outputs of other function calls
+echo "$(myfunc)"
+
+# index variables
+echo "my name is $1 and I enjoy $2"
+
+# loops
+for i in 
+
+
+```
 
 # Cluster Architecture
 
