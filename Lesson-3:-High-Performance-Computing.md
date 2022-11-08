@@ -183,22 +183,18 @@ Here are some examples of while-loops
 ```
 #!/usr/bin/bash
 
-# ----------
-# EXAMPLE 1:
-# ----------
+counter=10
+target=20
 
-# loop over numbers in a range
-counter=1
-factorial=1
-while [$counter<10];
+while [ $counter -le $target ]
 do
-    factorial=$(($factorial*$counter))
-    echo $i
+    diff=$(( $target - $counter))
+    echo "the difference is now $diff"
+    counter=$(($counter + 1))
 done
 
-# ----------
-# EXAMPLE 2:
-# ----------
+
+
 ```
 Check out this article with [more information on while-loops](https://www.cyberciti.biz/faq/bash-while-loop/).
 
@@ -289,7 +285,7 @@ matlab "fprintf('Hello World.\n')"
 matlab-mt "fprintf('Hello Multi-Threaded World.\n')"
 
 
-# You can also user variables describing the job in this script :
+# You can also use variables describing the job in this script :
 
 echo "PBS_JOBID            = $PBS_JOBID (job Id : 123.dhs)";
 echo "PBS_JOBNAME          = $PBS_JOBNAME (job name : JobName)";
@@ -333,7 +329,12 @@ You can also list the cluster nodes with :
 pbsnodes
 ```
 
-EXAMPLES
+Finally, you can kill jobs with
+```
+qdel *JOBID*
+```
+
+## EXAMPLES
 =====
 A simple job :
 ```
