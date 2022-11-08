@@ -112,11 +112,19 @@ Here are some examples of for-loops
 ```
 #!/usr/bin/bash
 
+# ----------
+# EXAMPLE 1:
+# ----------
+
 # loop over numbers in a range
 for i in {1..10};
 do
-echo $i
+    echo $i
 done
+
+# ----------
+# EXAMPLE 2:
+# ----------
 
 # instantiate an array
 myArray=('shell' 'scripts' 'are' 'love')
@@ -124,13 +132,41 @@ myArray=('shell' 'scripts' 'are' 'love')
 # loop over elements in the array
 for i in ${myArray[@]};
 do
-echo $i
+    echo $i
 done
 ```
 
 For more information, look at [how to instantiate and index bash arrays](https://opensource.com/article/18/5/you-dont-know-bash-intro-bash-arrays).
 
-### While Loops
+### While-Loops
+Here are some examples of while-loops
+
+```
+#!/usr/bin/bash
+
+# ----------
+# EXAMPLE 1:
+# ----------
+
+# loop over numbers in a range
+while $counter<10;
+do
+    echo $i
+done
+
+# ----------
+# EXAMPLE 2:
+# ----------
+
+# instantiate an array
+myArray=('shell' 'scripts' 'are' 'love')
+
+# loop over elements in the array
+for i in ${myArray[@]};
+do
+    echo $i
+done
+```
 
 
 
