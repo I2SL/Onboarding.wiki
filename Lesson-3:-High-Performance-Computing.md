@@ -1,21 +1,26 @@
 ## I<sup>2</sup>SL computing cluster
-The lab's computing cluster is a valuable tool at your disposal for running computing intensive tasks that can be distributed over multiple computers. Some examples might include running several instances of the same program for
+The lab's computing cluster is a valuable tool at your disposal for running computationally intensive tasks that can be distributed over multiple computers. Some examples use cases include:
+- running several instances of the same program with different input parameters (e.g. parameter scans)
+- generating synthetic datasets
+- training neural networks
+
+Each CPU (node) in the cluster is outfitted with a GPU which enable one to quickly execute parallelizable operations (like matrix multiplies). The whole point of clusters is to reduce the time spent waiting for programs to terminate. In this lesson, we'll go over the basics for how to work with cluster.
 
 ## Creating a cluster profile
-- email Jacob Trzaska
-- make your password
+Email the lab member in charge of maintaining the cluster (Jacob Trzaska as of 2022) asking them to make a user for you. 
+They will reply with a username and temporary password. 
 
 ## Accessing and interacting with the cluster
-install a SSH client
-- Windows [PuTTy](https://www.putty.org/)
-- open PuTTY ssh client
-```
-host name:         dhs.i2sl.optics.arizona.edu
-port:              22
-Connection type:   SSH
+The cluster is managed by a remote machine which we interact with through a terminal. If your local machine (laptop) has internet, you can connect to this machine using a Secure Shell Protocol (SSH). To do so, you will need to install an SSH client such as [PuTTy](https://www.putty.org/) if you don't have one already. 
 
+Once installed, open a PuTTy session and fill the following fields. 
 ```
-   
+HostName:          dhs.i2sl.optics.arizona.edu
+Port:              22
+Connection type:   SSH
+```
+
+Once the connection has been established, login to your account with the username and temporary password sent to you. Enter the command `passwd` to change your password as soon as possible. In your home directory, there is a read me file that briefly gives you idea on how to use the cluster. 
 
 
 ## Submitting jobs to the cluster
