@@ -66,6 +66,7 @@ Press `ctrl + X` to exit nano. It will ask if you want to save so press `Y` for 
 bash myScript.sh
 ```
 
+Congrats! You just wrote your first bash script!😄 
 
 ## Variables
 Variables can be instantiated and used elsewhere in the script by prepending a $ before the variable name. For example,
