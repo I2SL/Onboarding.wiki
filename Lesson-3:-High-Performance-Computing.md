@@ -22,7 +22,6 @@ Connection type:   SSH
 
 Once the connection has been established, login to your account with the username and temporary password sent to you. Enter the command `passwd` to change your password as soon as possible. In your home directory, there is a README file that briefly gives you idea on how to use the cluster, though most of its content is described here.
 
-## Submitting jobs to the cluster
 The cluster runs on the Linux OS so navigating the terminal involves the same commands as Git. Below are a list of basic commands that you might find useful. More advanced commands can easily be found from a quick google search.
 
 ```
@@ -36,9 +35,11 @@ rm -r my_directory # recursively removes all files in the directory and the dire
 echo "hello world" # prints 'hello world'
 ```
 
+## Submitting jobs to the cluster
+
 ## Writing shell scripts for task automation
 
-In this section, we will walk through how to write a shell script. A shell script is essentially a series of terminal commands that you can execute by calling the script. The advantage of writing these scripts is that you don't have to re-type the same set of commands every time you want to perform a certain task. Also your bash scripts can include variables and loops which can be very helpful. This youtube tutorial on [writing bash scripts](https://www.youtube.com/watch?v=PPQ8m8xQAs8) is another great resource that goes into more extensive details with examples.
+In this section, we will walk through how to write a shell script. A shell script is essentially a series of terminal commands that you can execute by calling the script. The advantage of writing these scripts is that you don't have to re-type the same set of commands every time you want to perform a certain task. Also your bash scripts can include variables, conditionals, and loops which can be very helpful. This youtube tutorial on [writing bash scripts](https://www.youtube.com/watch?v=PPQ8m8xQAs8) is another great resource that goes into more extensive details with examples.
 
 Determine which bash interpreter is running on the terminal by entering the command
 ```
@@ -55,7 +56,7 @@ nano my_shell_script.sh
 Now you are editing contents of the shell script. We must start every script with the proper *shebang* - the first line in the script prefixed by #! that tells our computer which interpreter to run on the text that follows. Your first line should be  whatever you saw when you ran `bash which`, likely 
 
 ```
-#! usr/bin/bash
+#!/usr/bin/bash
 ```
 
 
