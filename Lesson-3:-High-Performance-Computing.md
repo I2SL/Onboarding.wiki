@@ -72,8 +72,12 @@ Congrats! You just wrote your first bash script!😄
 Variables can be instantiated and used elsewhere in the script by prepending a $ before the variable name. For example,
 ```
 #!/usr/bin/bash
-name=myName
+name="Fido"
 echo "Hi $name, it is nice to meet you!"
+```
+Running this script outputs
+```
+Hi Fido, it is nice to meet you!
 ```
 ## Positional Arguments
 Positional arguments are ones that you may pass into the bash script when you run it
@@ -83,11 +87,15 @@ name=$1
 haircolor=$2
 flavor=$3
 
-echo "Hi! I'm $name, I have $haircolor hair, and my favorite icecream is $flavor."
+echo "Hi! I'm $name, I have $haircolor hair, and my favorite ice-cream is $flavor."
 ```
-Then when we run this shell script, we can execute the following in the terminal,
+If we run this shell script from the terminal, we can pass positional arguments in as follows
 ```
 bash myScript.sh "Fido" "brown" "plum"
+```
+Running this outputs
+```
+Hi! I'm Fido, I have brown hair and my favorite ice-cream is plum.
 ```
 
 ## Assigning Function Outputs
@@ -97,34 +105,37 @@ To assign a variable to the output of a function, bash requires that we wrap the
 myname=$(whoami)
 echo = "$myname"
 ```
-
 ## Loops
 
-
-
-
-
+### For-Loops
+Here are some examples of for-loops
 ```
 #!/usr/bin/bash
-# start with the right shebang!
 
-# setting variables
-name=daddy
+# loop over numbers in a range
+for i in {1..10};
+do
+echo $i
+done
 
-# to use variables, append the $-sign in front of the variable name
-echo "my name is $name"
+# instantiate an array
+myArray=('shell' 'scripts' 'are' 'love')
 
-# returning outputs of other function calls
-echo "$(myfunc)"
-
-# index variables
-echo "my name is $1 and I enjoy $2"
-
-# loops
-for i in 
-
-
+# loop over elements in the array
+for i in ${myArray[@]};
+do
+echo $i
+done
 ```
+
+For more information, look at [how to instantiate and index bash arrays](https://opensource.com/article/18/5/you-dont-know-bash-intro-bash-arrays).
+
+### While Loops
+
+
+
+
+
 
 # Cluster Architecture
 
