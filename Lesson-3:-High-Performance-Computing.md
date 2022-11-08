@@ -6,11 +6,11 @@ The I<sup>2</sup>SL computing cluster is a valuable tool at your disposal for ru
 
 Each computing node in the cluster is outfitted with a GPU which enable one to quickly execute parallelizable operations (like matrix multiplies). The whole point of clusters is to reduce the time spent waiting for programs to terminate. In this lesson, we'll go over the basics for how to work with cluster.
 
-## Creating a cluster profile
+# Creating a Profile
 Email the lab member in charge of maintaining the cluster (Jacob Trzaska as of 2022) asking them to make a user for you. 
 They will reply with a username and temporary password. 
 
-## Accessing and interacting with the cluster
+# Connecting to the Cluster
 The cluster is managed by a remote machine which we interact with through a terminal. If your local machine (laptop) has internet, you can connect to this machine using a Secure Shell Protocol (SSH). To do so, you will need to install an SSH client such as [PuTTy](https://www.putty.org/) if you don't have one already. 
 
 Once installed, open a PuTTy session and fill the following fields. 
