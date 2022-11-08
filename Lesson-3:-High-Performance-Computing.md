@@ -65,8 +65,8 @@ You can also list the cluster nodes with:
 ```
 pbsnodes
 ```
-
-EXAMPLo "PBS_JOBID         = $PBS_JOBID (job Id : 123.dhs)";
+```
+EXAMPLE "PBS_JOBID         = $PBS_JOBID (job Id : 123.dhs)";
 echo "PBS_JOBNAME          = $PBS_JOBNAME (job name : JobName)";
 echo "PBS_ARRAYID          = $PBS_ARRAYID (task id, only defined if this job is an array)";
 echo "PBS_NODEFILE         = $PBS_NODEFILE (name of the file containing all the hosts allocated for this job)";
