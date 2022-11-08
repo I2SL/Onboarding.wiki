@@ -20,13 +20,31 @@ Port:              22
 Connection type:   SSH
 ```
 
-Once the connection has been established, login to your account with the username and temporary password sent to you. Enter the command `passwd` to change your password as soon as possible. In your home directory, there is a read me file that briefly gives you idea on how to use the cluster. 
-
+Once the connection has been established, login to your account with the username and temporary password sent to you. Enter the command `passwd` to change your password as soon as possible. In your home directory, there is a README file that briefly gives you idea on how to use the cluster, though most of its content is described here.
 
 ## Submitting jobs to the cluster
+The cluster runs on the Linux OS so navigating the terminal involves the same commands as Git (see Lesson 1).
+```
+ls                 # shows all files/subdirectories in the working directory
+cd my_directory/   # enters the directory 'my_directory'
+cd ..              # goes to the parent directory
+mkdir new_dir      # makes a new directory called 'new_dir' in the working directory
+rm my_file.xxx     # removes the file 'my_file.xxx' from the working directory
+rm my_*            # removes all files whose names match the prefix 'my_' from the working directory
+rm -r my_directory # recursively removes all files in the directory and the directory itself
+echo helloworld    # prints 'helloworld'
 
 
-You can also list the cluster nodes with :
+## Bash Scripting for Task Automation
+
+Determine which bash sa
+```
+which bash
+```
+
+
+
+You can also list the cluster nodes with: 
 ```
 pbsnodes
 ```
