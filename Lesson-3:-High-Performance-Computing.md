@@ -1,5 +1,5 @@
-## I<sup>2</sup>SL computing cluster
-The lab's computing cluster is a valuable tool at your disposal for running computationally intensive tasks that can be distributed over multiple computers. Some examples use cases include:
+## Introduction
+I<sup>2</sup>SL computing cluster is a valuable tool at your disposal for running computationally intensive tasks that can be distributed over multiple computers. Some examples use cases include:
 - running several instances of the same program with different input parameters (e.g. parameter scans)
 - generating synthetic datasets
 - training neural networks
@@ -58,21 +58,15 @@ Now you are editing contents of the shell script. We must start every script wit
 ```
 
 ## Submitting jobs to the cluster
-SYNOPSIS
-=====
 
-This document is a short description of the cluster structure.
-
-ARCHITECTURE
-=====
-
+## Cluster Architecture
 The cluster currently consists of :
-        - 9 CPU nodes (64 cores, 256GB RAM, 1.5TB SSD, 3.2TB HDD in RAID0, 10Gb/s link)
-        - 10 GPU nodes (64 cores, 256GB RAM, 1.8TB SSD in RAID0, 4x NVidia P100 with 16GB NVRAM each, 10Gb/s)
-        - 2 NAS (72TB each, 40Gb/s).
+- 9 CPU nodes (64 cores, 256GB RAM, 1.5TB SSD, 3.2TB HDD in RAID0, 10Gb/s link)
+- 10 GPU nodes (64 cores, 256GB RAM, 1.8TB SSD in RAID0, 4x NVidia P100 with 16GB NVRAM each, 10Gb/s)
+- 2 NAS (72TB each, 40Gb/s).
 
 Hostname convention :
-        - cpu-%d-%02d : CPU nodes (cpu-0-01, cpu-0-02, ...)
+- cpu-%d-%02d : CPU nodes (cpu-0-01, cpu-0-02, ...)
         - cpu-%d-%02d : GPU nodes (gpu-0-00, gpu-0-01, ...)
 
 DATA ACCESS
