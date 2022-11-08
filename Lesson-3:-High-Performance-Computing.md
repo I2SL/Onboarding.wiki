@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 The I<sup>2</sup>SL computing cluster is a valuable tool at your disposal for running computationally intensive tasks that can be distributed over multiple computers. Some examples use cases include:
 - running several instances of the same program with different input parameters (e.g. parameter scans)
 - generating synthetic datasets
@@ -35,7 +35,7 @@ rm -r my_directory # recursively removes all files in the directory and the dire
 echo "hello world" # prints 'hello world'
 ```
 
-## Writing shell scripts for task automation
+# Writing shell scripts for task automation
 
 In this section, we will walk through how to write a shell script. A shell script is essentially a series of terminal commands that you can execute by calling the script. The advantage of writing these scripts is that you don't have to re-type the same set of commands every time you want to perform a certain task. Also your bash scripts can include variables, conditionals, and loops which can be very helpful. This youtube tutorial on [writing bash scripts](https://www.youtube.com/watch?v=PPQ8m8xQAs8) is another great resource that goes into more extensive details with examples.
 
@@ -57,9 +57,9 @@ Now you are editing contents of the shell script. We must start every script wit
 #!/usr/bin/bash
 ```
 
-## Submitting jobs to the cluster
 
-## Cluster Architecture
+# Cluster Architecture
+
 The cluster currently consists of :
 - 9 CPU nodes (64 cores, 256GB RAM, 1.5TB SSD, 3.2TB HDD in RAID0, 10Gb/s link)
 - 10 GPU nodes (64 cores, 256GB RAM, 1.8TB SSD in RAID0, 4x NVidia P100 with 16GB NVRAM each, 10Gb/s)
@@ -69,23 +69,23 @@ Hostname convention :
 - cpu-%d-%02d : CPU nodes (cpu-0-01, cpu-0-02, ...)
         - cpu-%d-%02d : GPU nodes (gpu-0-00, gpu-0-01, ...)
 
-DATA ACCESS
-=====
+# Data Access
 
 The scratch space of every machine is available from each machine in /shared, with the following structure :
-        /shared/SharedData-0            - Scratch space on NAS 0.
-        /shared/SharedData-1            - Scratch space on NAS 1.
-        /shared/<hostname>/SSD[1-9]     - Scratch space on node <hostname>, SSD.
-        /shared/<hostname>/HDD[1-9]     - Scratch space on node <hostname>, HDD.
+```
+/shared/SharedData-0            # Scratch space on NAS 0.
+/shared/SharedData-1            # Scratch space on NAS 1.
+/shared/<hostname>/SSD[1-9]     # Scratch space on node <hostname>, SSD.
+/shared/<hostname>/HDD[1-9]     # Scratch space on node <hostname>, HDD.
+```
+ For instance :
+```
+/shared/cpu-0-05/hdd1           # HDD space #1 on cpu-0-05.
+/shared/gpu-0-07/ssd1           # SSD space #1 on gpu-0-07.
+```
+Note that the directories might not be visible in /shared and will only be accessible once requested (after blindly using cd).
 
-        For instance :
-        /shared/cpu-0-05/hdd1           - HDD space #1 on cpu-0-05.
-        /shared/gpu-0-07/ssd1           - SSD space #1 on gpu-0-07.
-
-        Note that the directories might not be visible in /shared and will only be accessible once requested (after blindly using cd).
-
-SUBMITTING JOBS
-=====
+# Submitting Jobs
 
 The users can submit jobs to the PBS Torque/Maui scheduler queue by first writing a job script with the following structure :
 ```
