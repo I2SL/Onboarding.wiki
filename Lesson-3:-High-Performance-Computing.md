@@ -32,15 +32,19 @@ mkdir new_dir      # makes a new directory called 'new_dir' in the working direc
 rm my_file.xxx     # removes the file 'my_file.xxx' from the working directory
 rm my_*            # removes all files whose names match the prefix 'my_' from the working directory
 rm -r my_directory # recursively removes all files in the directory and the directory itself
-echo helloworld    # prints 'helloworld'
-
-
-## Bash Scripting for Task Automation
-
-Determine which bash sa
+echo "hello world" # prints 'hello world'
 ```
-which bash
+
+
+
+
+## Writing shell scripts for task automation
+
+Determine the bash interpreter running on the terminal by entering the command
 ```
+bash which
+```
+The output you see will be necessary for telling the computer which interpreter it should use to read our shell scripts. A shell script is essentially a series of terminal commands that you can execute by running the script.
 
 
 
