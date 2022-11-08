@@ -39,6 +39,7 @@ echo "hello world" # prints 'hello world'
 
 In this section, we will walk through how to write a shell script. A shell script is essentially a series of terminal commands that you can execute by calling the script. The advantage of writing these scripts is that you don't have to re-type the same set of commands every time you want to perform a certain task. Also your bash scripts can include variables, conditionals, and loops which can be very helpful. This youtube tutorial on [writing bash scripts](https://www.youtube.com/watch?v=PPQ8m8xQAs8) is another great resource that goes into more extensive details with examples.
 
+## Hello World
 Determine which bash interpreter is running on the terminal by entering the command
 ```
 bash which
