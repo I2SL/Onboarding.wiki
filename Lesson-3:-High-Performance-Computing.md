@@ -23,7 +23,8 @@ Connection type:   SSH
 Once the connection has been established, login to your account with the username and temporary password sent to you. Enter the command `passwd` to change your password as soon as possible. In your home directory, there is a README file that briefly gives you idea on how to use the cluster, though most of its content is described here.
 
 ## Submitting jobs to the cluster
-The cluster runs on the Linux OS so navigating the terminal involves the same commands as Git (see Lesson 1).
+The cluster runs on the Linux OS so navigating the terminal involves the same commands as Git. Below are a list of basic commands that you might find useful. More advanced commands can easily be found from a quick google search.
+
 ```
 ls                 # shows all files/subdirectories in the working directory
 cd my_directory/   # enters the directory 'my_directory'
@@ -35,16 +36,27 @@ rm -r my_directory # recursively removes all files in the directory and the dire
 echo "hello world" # prints 'hello world'
 ```
 
-
-
-
 ## Writing shell scripts for task automation
 
-Determine the bash interpreter running on the terminal by entering the command
+In this section, we will walk through how to write a shell script. A shell script is essentially a series of terminal commands that you can execute by calling the script. The advantage of writing these scripts is that you don't have to re-type the same set of commands every time you want to perform a certain task. Also your bash scripts can include variables and loops which can be very helpful.
+
+Determine which bash interpreter is running on the terminal by entering the command
 ```
 bash which
 ```
-The output you see will be necessary for telling the computer which interpreter it should use to read our shell scripts. A shell script is essentially a series of terminal commands that you can execute by running the script.
+You should see an output like `usr/bin/bash`. This will be necessary for telling the computer which interpreter it should use to read our shell scripts. 
+
+To make a shell script, navigate to the desired directory in which you want the script to be saved. Then make and open the script in the [nano text editor](https://www.nano-editor.org/) by running the command,
+
+```
+nano my_shell_script.sh
+```
+
+Now you are editing contents of the shell script. We must start every script with the proper *shebang* - the first line in the script prefixed by #! that tells our computer which interpreter to run on the text that follows. Your first line should be  whatever you saw when you ran `bash which`, likely 
+
+```
+#! usr/bin/bash
+```
 
 
 
