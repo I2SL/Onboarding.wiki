@@ -71,7 +71,7 @@ These platforms will also give you a doi which you can cite in your manuscript s
 
 When it comes to mathematical notation, your priority should always be to choose the notation that most precisely and concisely expresses the theory underpinning your research. That said, we have established a few guidelines that should serve as first-pass when drafting manuscripts so that everyone in our lab is on the same page about the mathematical objects being defined.
 
-- Differential elements should go at the end of the integrand:
+- Differential elements should go at the end of the integrand. Example:
 
 Correct ✔️ 
 
@@ -81,7 +81,7 @@ Incorrect ❌
 
 $$ \int dx x^2 $$ 
 
-- Numerical column vectors should be represented with boldface lowercase letters, not overarrows:
+- Numerical column vectors should be represented with boldface lowercase alphabetical letters, not overarrows. Example:
 
 Correct ✔️ 
 
@@ -91,7 +91,17 @@ Incorrect ❌
 
 $$  \vec{x} = [x_1, x_2, ..., x_n]^{\intercal}$$
 
-- Numerical vector inner-products should be represented as a row vector times a column vector by using the transpose or dagger symbols (depending on the field of the vectors):
+- Numerical matrices should be represented with uppercase alphabetical letters. Example:
+
+$$ 
+A = 
+\begin{bmatrix}
+a_{11} & a_{12} \\
+a_{21} & a_{22}
+\end{bmatrix}
+$$
+
+- Numerical vector inner-products should be represented as a row vector times a column vector by using the transpose or dagger symbols (depending on the field of the vectors). Example:
 
 $$ 
 \begin{align}
@@ -100,7 +110,7 @@ $$
 \end{align}
 $$
 
-- Numerical vector outer-products should be represented as a column vector times a row vector by using the transpose or dagger symbols (depending on the field of the vectors):
+- Numerical vector outer-products should be represented as a column vector times a row vector by using the transpose or dagger symbols (depending on the field of the vectors). Example:
 
 $$ 
 \begin{align}
@@ -110,15 +120,25 @@ $$
 $$
 
 
-- inner products between functions should be represented with angle brackets:
+- function inner-products should be represented with angle brackets. Example:
 
-$$ <f,g> = \int f(x)^{*} g(x) dx $$
+$$ \langle f , g \rangle = \int f(x)^{*} g(x) dx $$
 
-- inner products? x^Ty, x dot y, <x,y>??
-- how should we represent haddamard product? (point-wise multiplication)
-- how should we represent array indexing? Subscripts? Square brackets?
-- How should we represent matrices? Upper-Case alphabetical (unbolded)
-- when do we use greek symbols? Generally for non-variable scalars, probability distribution parameters, 
+- The Hadadamard product (point-wise multiplication) between two matrices of the same dimension is denoted as:
+
+$$
+A \odot B
+$$
+
+- We will use einstein summation notation for representing tensor multiplication
+
+$$ 
+   X_{i j k} Y^{j k}_{\ell} = \sum_{j,k} X_{i j k} Y^{j k }_{\ell} = Z_{i \ell}
+$$
+
+- when do we use greek symbols? 
+    - Generally for non-variable scalars
+    - Probability distribution parameters
 - Common probability letters:
 	- \mu denotes mean
 	- \Sigma denotes covariance matrix
