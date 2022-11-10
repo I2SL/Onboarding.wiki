@@ -154,6 +154,9 @@ In general, the git workflow for any project can be summarized in the following 
 6. go to step 3
 
 
+This concludes Lesson 1! We'll see you in Lesson 2. ✌️  
+
+
 # OPTIONAL
 
 The following sections introduce more advanced git functionalities that you can incorporate into your workflow.
