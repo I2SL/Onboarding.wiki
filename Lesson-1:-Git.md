@@ -58,9 +58,9 @@ So lets do that. In your bash command line, enter the 'Onboarding' directory and
 cd Onboarding/member_bios
 ```
 
-Once here, we'll make a new file called '<firstname>_<lastname>.txt' (e.g. 'john_doe.txt') with your name in it by running the command,
+Once here, we'll make a new markdown file called '<firstname>-<lastname>.md' (e.g. 'john-doe.md') with your name in it by running the command,
 ```
-nano <firstname>_<lastname>.txt
+nano <firstname>-<lastname>.md
 ```
 You should see a text editor open up. Start by typing in your first and last name in the editor. Then press `ctrl + X` to close the file. The editor will ask you if you want to save your file so press `Y` to confirm.
 
@@ -75,12 +75,12 @@ git status
 
 You should see some red text with your filename in it under the heading 'Untracked files:'. 
 
-![untracked_bio](https://user-images.githubusercontent.com/27661861/200972953-e9e1d520-9702-425a-885a-94735a5171bc.JPG)
+<INSERT IMAGE HERE>
 
 This means that git has seen the new file but it is not tracking it. That is, git has not been told yet that this a file we want to apply version-control to and include in the remote repo. So lets add it to the list of things git needs to track by entering your filename in the command.
 
 ```
-git add member_bios/<firstname>_<lastname>.txt
+git add member_bios/<firstname>-<lastname>.md
 ```
 
 So far, we've just told git to track this file. To get this change on the remote repo we must also 'stage' the file for a 'commit'. A commit can be thought of as a checkpoint in the version history of the repo, kind of like a video game. If you die in a video game level then you respawn at the checkpoint. A commit is similar in that it serves as a save point for the repo that you can jump back to. As you develop your project codebase, it is important to place commits along the way. This way you can choose to revert to past versions of the repo - a particularly useful functionality when you discover that the change you made breaks the project. 
@@ -107,7 +107,7 @@ Awesome!🥳 You've just committed your bio file! Now lets actually add some of 
 Open up your bio in the nano text editor again with
 
 ```
-nano Onboarding/<firstname>_<lastname>.txt
+nano Onboarding/<firstname>-<lastname>.md
 ```
 
 In the text editor, write a bio for yourself in the third person.(*NOTE*: This is the bio we'll be using for your lab profile on the I2SL webpage so make sure you're satisfied with it). Again, close the file with `ctrl + X` and save the changes with `Y`. Check to see what the status of the repository is now.
@@ -126,7 +126,7 @@ and push the changes to the remote repo with
 ```
 git push
 ```
-You're all done!
+Nice work! Your completed bio should now be on the remote repo. If you would like, also feel free
 
 # Pulling Changes
 If any changes happen in the remote repo that you did not happen on your local repo (e.g. if a collaborator made updates to the codebase), then the you can easily get the changes by executing the command
@@ -135,7 +135,7 @@ If any changes happen in the remote repo that you did not happen on your local r
 git pull
 ```
 
-Lets try this out. Go back to the [I2SL Onboarding repository](https://github.com/I2SL/Onboarding) and click the <fas fa-write>
+Lets try this out. Go back to [I2SL Onboarding repository](https://github.com/I2SL/Onboarding) and click the 'edit' pencil button (pencil) for the repository README.md. In the section title 'Members who Completed Lesson 1' insert your name with a  ✅ next to it.
 
 
 # Git Workflow Summary
