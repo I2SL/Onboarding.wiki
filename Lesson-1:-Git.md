@@ -45,7 +45,7 @@ git clone https://github.com/I2SL/Onboarding.git
 Great! Now you have a local copy of the onboarding repository downloaded to your local machine! 😄 
 Time to mess around with it.
 
-# Pulling, Editing, and Pushing
+# Commits
 The repository you just cloned now exists in two places:
 
 1) on your machine (local repo)
@@ -58,9 +58,9 @@ So lets do that. In your bash command line, enter the 'Onboarding' directory and
 cd Onboarding/member_bios
 ```
 
-Once here, we'll make a new file called 'firstname_lastname.txt' with your name by running the command,
+Once here, we'll make a new file called '<firstname>_<lastname>.txt' (e.g. 'john_doe.txt') with your name in it by running the command,
 ```
-nano firstname_lastname.txt
+nano <firstname>_<lastname>.txt
 ```
 You should see a text editor open up. Start by typing in your first and last name in the editor. Then press `ctrl + X` to close the file. The editor will ask you if you want to save your file so press `Y` to confirm.
 
@@ -77,16 +77,22 @@ You should see some red text with your filename in it under the heading 'Untrack
 
 ![untracked_bio](https://user-images.githubusercontent.com/27661861/200972953-e9e1d520-9702-425a-885a-94735a5171bc.JPG)
 
-This means that git has seen the new file but it is not tracking it. That is, git has not been told yet that this a file we want to apply version-control to and include in the remote repo.
+This means that git has seen the new file but it is not tracking it. That is, git has not been told yet that this a file we want to apply version-control to and include in the remote repo. So lets add it to the list of things git needs to track by entering your filename in the command.
 
- 
+```
+git add member_bios/<firstname>_<lastname>.txt
+```
 
+So far, we've just told git to track this file - also called 'staging' the file for a 'commit'. A commit can be thought of as a checkpoint in the version history of the repo, kind of like a video game. If you die in a video game level then you respawn at the checkpoint. A commit is similar in that it serves as a save point for the repo that you can jump back to. By placing commits along the way of your project's codeabse development, you can choose to revert to past versions of the repo. This is particularly useful when you make a change that breaks the code but you don't know why. To 'commit' the changes you've just made to the onboarding repo with your bio text file, enter
 
+```
+git commit -m "<Your commit message here>"
+``` 
 
-
-
-
-As someone who can now manipulate the onboarding repository both on your local machine and on the 
+Commit messages should provide a brief description of the change you've made, for instance 
+```
+git commit -m "added <firstname> <lastname>'s bio"
+```
 
 
 # Branching
