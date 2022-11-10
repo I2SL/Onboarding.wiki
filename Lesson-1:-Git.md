@@ -138,8 +138,10 @@ git pull
 Lets try this out. Go back to the [I2SL Onboarding repository](https://github.com/I2SL/Onboarding) and click the <fas fa-write>
 
 
+# Git Workflow Summary
 
-In general, the git workflow for any project can be summarized with in the following steps
+In general, the git workflow for any project can be summarized in the following steps:
+
 0. pull any changes made to the remote by other collaborators `git pull`
 1. create new files in your local repo
 2. add the new files `git add  <newfilename>`
