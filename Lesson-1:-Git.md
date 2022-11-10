@@ -11,7 +11,7 @@ Version control is a piece of software that tracks changes to a Git repository -
 When and how to use these functionalities will be the focus of this lesson.
 
 # The Git Terminal
-With git installed, open a Bash terminal by typing 'Git Bash' into your application search bar. You should see something like this,
+With git installed, open a Bash terminal by typing 'Git Bash' into your application search bar. You should see something like this:
 
 ![bash_window](https://user-images.githubusercontent.com/27661861/200966645-37b4dd7e-34d1-4773-b8b2-4e8bd33343c6.JPG)
 
@@ -31,64 +31,74 @@ echo "hello world" # prints 'hello world'
 Feel free to play around with these!
 
 # Cloning a Repository
-In this lesson we'll be cloning [the I2SL onboarding repository](https://github.com/I2SL/Onboarding) so you can get familiar with git and its functionalities before starting to contribute to your project. First navigate to the directory on your computer where you wish to download the repository (note: you'll be able to delete it later so don't worry too much about where you put it). 
+In this lesson we'll be cloning this repository so you can get familiar with git and its functionalities before starting to build out your project. First, navigate to the directory on your computer where you wish to download the repository by executing the following in your bash terminal:
 
-In a separate tab, navigate to the Onboarding repository and click the green `<> Code` button on the top-right. Then copy the https:// link that appears in the drop-down menu.
+```
+cd <my/desired/directory>
+```
 
-![clone_repo](https://user-images.githubusercontent.com/27661861/200968653-f997f011-35f0-47e2-a61f-f11732d358a2.JPG)
+(*NOTE*: You'll be able to delete it later so don't worry too much about where you put it). 
 
-Going back to your open bash terminal, run the following command by pasting the link in the command line
+In your open bash terminal, run the following command:
+
 ```
 git clone https://github.com/I2SL/Onboarding.git
 ```
-
 Great! Now you have a local copy of the onboarding repository downloaded to your local machine! 😄 
 Time to mess around with it.
 
+If you wish to clone other repositories in the future, the process is nearly identical. You'll just need to [get the repository's url first](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository).
+
 # Pushing Changes
+
 The repository you just cloned now exists in two places:
 
 1) on your machine (local repo)
 2) on github's servers (remote repo)
 
 The whole point of doing this is so that you can work on your local repo and 'push' (submit) changes to the shared remote repo. 
-So lets do that. In your bash command line, enter the 'Onboarding' directory and navigate to the folder titled 'member_bios' by executing
+So lets do that. In the remainder of this lesson we'll be making a file containing your bio and pushing it to the version of the repository hosted on github. In your bash command line, enter the 'Onboarding' directory and navigate to the folder titled 'member_bios' by executing:
 
 ```
 cd Onboarding/member_bios
 ```
 
-Once here, we'll make a new markdown file called '<firstname>-<lastname>.md' (e.g. 'john-doe.md') with your name in it by running the command,
+Once here, we'll make a new markdown file called '<firstname>-<lastname>.md' (e.g. 'john-doe.md') with your name in it by running the command:
+
 ```
 nano <firstname>-<lastname>.md
 ```
-You should see a text editor open up. Start by typing in your first and last name in the editor. Then press `ctrl + X` to close the file. The editor will ask you if you want to save your file so press `Y` to confirm.
 
-Now lets see if git has registered this new file in the repository. We'll first navigate back to the root directory of the repo 'Onboarding/' with
+You should see a text editor open up. Type in your first and last name in the editor. Then press `ctrl + X` to close the file. The editor will ask you if you want to save your file so press `Y` to confirm. As an aside, you don't have to edit this file in the terminal if you don't want to. You could use another more enjoyable editor like atom. We're showing you how to do things from the terminal alone so that you have some experience before encountering Lesson 3 where we interact with lab's computing cluster.
+
+Ok, let's see if git has registered this new file in the repository. We'll first navigate back to the root directory of the repo 'Onboarding/' with:
+
 ```
 cd ..
 ```
-and check its status with
+
+and check its status with:
+
 ```
 git status
 ```
 
-You should see some red text with your filename in it under the heading 'Untracked files:'. 
+You should see some red text with your filename in it under the heading 'Untracked files:'.
 
-<INSERT IMAGE HERE>
+![untracked_file](https://user-images.githubusercontent.com/27661861/201016426-6b135d43-b9bc-4226-93ab-8336d02f553d.JPG)
 
-This means that git has seen the new file but it is not tracking it. That is, git has not been told yet that this a file we want to apply version-control to and include in the remote repo. So lets add it to the list of things git needs to track by entering your filename in the command.
+This means that git has seen the new file but it is not tracking it. That is, git has not been told yet that this a file we want to apply version-control to. So lets add it to the list of things git needs to track by entering your filename in the command.
 
 ```
 git add member_bios/<firstname>-<lastname>.md
 ```
 
-So far, we've just told git to track this file. To get this change on the remote repo we must also 'stage' the file for a 'commit'. A commit can be thought of as a checkpoint in the version history of the repo, kind of like a video game. If you die in a video game level then you respawn at the checkpoint. A commit is similar in that it serves as a save point for the repo that you can jump back to. As you develop your project codebase, it is important to place commits along the way. This way you can choose to revert to past versions of the repo - a particularly useful functionality when you discover that the change you made breaks the project. 
+So far, we've just told git to track changes to this file locally. To get this change on the remote repo we must also 'stage' the file for a 'commit'. A commit can be thought of as a checkpoint in the version history of the repo, kind of like a video game. If you die in a video game level then you respawn at the checkpoint. A commit is similar in that it serves as a save point for the repo that you can jump back to. As you develop your project codebase, it is important to place commits along the way. This way you can choose to revert to past versions of the repo - a particularly useful functionality when you discover that the change you made breaks the project. 
 
-To 'commit' the changes you've just made to the onboarding repo by creating your bio, enter
+Let's 'commit' the bio file you just made to the onboarding repo by entering:
 
 ```
-git commit -m "<Your commit message here>"
+git commit -am "<Your commit message here>"
 ``` 
 
 Commit messages should provide a brief description of the change you've made, for instance 
@@ -103,8 +113,8 @@ Finally, we'll push this commit to the remoter repo with
 git push
 ```
 
-Awesome!🥳 You've just committed your bio file! Now lets actually add some of your details to it.
-Open up your bio in the nano text editor again with
+Awesome!🥳 You've just committed your bio file! Now lets actually fill it with more than just your name.
+Open up your bio in nano again with
 
 ```
 nano Onboarding/<firstname>-<lastname>.md
@@ -126,12 +136,13 @@ and push the changes to the remote repo with
 ```
 git push
 ```
-Nice work! Your completed bio should now be on the remote repo.
+Nice work! Your completed bio is now be on the remote repo!
 
 # Pulling Changes
-If any changes were made to the remote repo that are not in your local repo (e.g. if a collaborator made updates to the codebase), then you'll want to get those before making any edits to your local repo.
 
-Lets try this out. Go back to [I2SL Onboarding repository](https://github.com/I2SL/Onboarding) and click the 'edit' pencil button (pencil) for the repository README.md. In the section titled 'Members who Completed Lesson 1' insert your name with a ✅ next to it. Then scroll down and click 'commit changes'. This is basically doing `git commit` and `git push` but on the server's end.
+In general changes can be made to the remote repo that are not reflected in your local repo (e.g. if a collaborator made updates to the codebase). To get your local repo up to date with the remote, you'll want `pull` those changes before making any edits to your local repo.
+
+Lets try this out. Open the [I2SL Onboarding repository](https://github.com/I2SL/Onboarding) in a new browser tab and click the 'edit' pencil button for the repository README.md. In the section titled 'Members who Completed Lesson 1' insert your name with a ✅ next to it. Then scroll down and click 'commit changes'. This is basically doing `git commit` and `git push` but on the server's end.
 
 To bring your local repo up to speed with the changes in the remote repo, execute the command
 
@@ -154,7 +165,7 @@ In general, the git workflow for any project can be summarized in the following 
 6. go to step 3
 
 
-This concludes Lesson 1! We'll see you in Lesson 2. ✌️  
+Congrats! You've just completed Lesson 1! We'll see you in Lesson 2. ✌️  
 
 
 # OPTIONAL
