@@ -6,7 +6,7 @@ If you are joining a project with an already well-developed codebase, your freed
 
 Why? 
  1) It is an open-source programming language which makes it accessible and easy to update
- 2) It has all the same functionality as matlab
+ 2) It has all the same functionality as matlab (with appropriate packages installed)
  3) You can run your code alongside markdown blocks for better readibility (e.g. JupyterNoteboks)
 
 
