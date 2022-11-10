@@ -85,7 +85,7 @@ $$ \int dx x^2 $$
 
 Correct ✔️ 
 
-$$ \mathbf{x} = [x_1, x_2, ..., x_n]^{T} $$
+$$ \mathbf{x} = [x_1, x_2, ..., x_n]^{\intercal} $$
 
 Incorrect ❌ 
 
