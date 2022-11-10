@@ -103,7 +103,7 @@ Finally, we'll push this commit to the remoter repo with
 git push
 ```
 
-Awesome!🥳 You've just committed your bio file! Now lets actually add some of your details to it.😼
+Awesome!🥳 You've just committed your bio file! Now lets actually add some of your details to it.
 Open up your bio in the nano text editor again with
 
 ```
