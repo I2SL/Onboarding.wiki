@@ -56,8 +56,10 @@ The repository you just cloned now exists in two places:
 1) on your machine (local repo)
 2) on github's servers (remote repo)
 
-The whole point of doing this is so that you can work on your local repo and 'push' (submit) changes to the shared remote repo. 
-So lets do that. In the remainder of this lesson we'll be making a file containing your bio and pushing it to the version of the repository hosted on github. In your bash command line, enter the 'Onboarding' directory and navigate to the folder titled 'member_bios' by executing:
+The whole point of doing this is so that you can work on your local repo and 'push' (submit) changes to the shared remote repo. In the remainder of this lesson we'll be making a file containing your bio and pushing it to the version of the repository hosted on github. 
+
+### Make a new file
+In your bash command line, enter the 'Onboarding' directory and navigate to the folder titled 'member_bios' by executing:
 
 ```
 cd Onboarding/member_bios
@@ -93,7 +95,10 @@ This means that git has seen the new file but it is not tracking it. That is, gi
 git add member_bios/<firstname>-<lastname>.md
 ```
 
-So far, we've just told git to track changes to this file locally. To get this change on the remote repo we must also 'stage' the file for a 'commit'. A commit can be thought of as a checkpoint in the version history of the repo, kind of like a video game. If you die in a video game level then you respawn at the checkpoint. A commit is similar in that it serves as a save point for the repo that you can jump back to. As you develop your project codebase, it is important to place commits along the way. This way you can choose to revert to past versions of the repo - a particularly useful functionality when you discover that the change you made breaks the project. 
+So far, we've just told git to track changes to this file locally. To get this change on the remote repo we must also 'stage' the file for a 'commit'.
+
+### Commit
+A commit can be thought of as a checkpoint in the version history of the repo, kind of like a video game. If you die in a video game level then you respawn at the checkpoint. A commit is similar in that it serves as a save point for the repo that you can jump back to. As you develop your project codebase, it is important to place commits along the way. This way you can choose to revert to past versions of the repo - a particularly useful functionality when you discover that the change you made breaks the project. 
 
 Let's 'commit' the bio file you just made to the onboarding repo by entering:
 
@@ -106,7 +111,7 @@ Commit messages should provide a brief description of the change you've made, fo
 ```
 git commit -am "added <firstname> <lastname>'s bio"
 ```
-
+### Push
 Finally, we'll push this commit to the remoter repo with
 
 ```
