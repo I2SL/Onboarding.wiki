@@ -149,13 +149,15 @@ In general, the git workflow for any project can be summarized with in the follo
 6. go to step 3
 
 
-# Branching
+# OPTIONAL
+
+The following sections introduce more advanced git functionalities that you can incorporate into your workflow.
+
+## Branching and Merging
 [Git branching and merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
 
 The next functionality of git that we will explore is branching
 
-# Checkout
+# Checking Out Heads
 
-#
-
-# Merge Conflicts
+# Handling Merge Conflicts
