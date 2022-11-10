@@ -1,7 +1,7 @@
 # Introduction
 In this lesson you'll be introduced to Git - an invaluable version control software that will support the development of your project codebase. We'll be exploring several key functionalities of Git and how to make use of them with some basic commands. Whether you are collaborating on a project or working independently, this will be an important skill to incorporate into your workflow.
 
-# What is version control?
+# What is Version-Control?
 Version control is a piece of software that tracks changes to a Git repository - a special kind of folder that contains your codebase. In doing so, there are three fundamental functionalities that Git enables:
 
 1) It allows you to revert to previous versions of your repository.
@@ -45,7 +45,7 @@ git clone https://github.com/I2SL/Onboarding.git
 Great! Now you have a local copy of the onboarding repository downloaded to your local machine! 😄 
 Time to mess around with it.
 
-# Commits
+# Pushing Changes
 The repository you just cloned now exists in two places:
 
 1) on your machine (local repo)
@@ -94,7 +94,7 @@ git commit -m "<Your commit message here>"
 Commit messages should provide a brief description of the change you've made, for instance 
 
 ```
-git commit -m "added <firstname> <lastname>'s bio"
+git commit -am "added <firstname> <lastname>'s bio"
 ```
 
 Finally, we'll push this commit to the remoter repo with
@@ -118,7 +118,7 @@ git status
 
 This time you'll see that git has detected a change in a tracked file, but the file is not yet staged for a commit. So drop a commit of these new changes with 
 ```
-git commit -m "updated <firstname>_<lastname>.txt bio"
+git commit -am "updated <firstname> <lastname>'s bio"
 ```
 
 and push the changes to the remote repo with
@@ -128,18 +128,34 @@ git push
 ```
 You're all done!
 
+# Pulling Changes
+If any changes happen in the remote repo that you did not happen on your local repo (e.g. if a collaborator made updates to the codebase), then the you can easily get the changes by executing the command
+
+```
+git pull
+```
+
+Lets try this out. Go back to the [I2SL Onboarding repository](https://github.com/I2SL/Onboarding) and click the <fas fa-write>
+
+
 
 In general, the git workflow for any project can be summarized with in the following steps
-
+0. pull any changes made to the remote by other collaborators `git pull`
 1. create new files in your local repo
 2. add the new files `git add  <newfilename>`
 3. modify the files
 4. commit the changes you made to the files `git commit -m "<message>"`
-5. push these changes to the remote repo `git push origin <branch>`
+5. push these changes to the remote repo `git push`
 6. go to step 3
 
 
-# Branching and Merging
+# Branching
 [Git branching and merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
+
+The next functionality of git that we will explore is branching
+
+# Checkout
+
+#
 
 # Merge Conflicts
