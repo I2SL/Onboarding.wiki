@@ -126,17 +126,20 @@ and push the changes to the remote repo with
 ```
 git push
 ```
-Nice work! Your completed bio should now be on the remote repo. If you would like, also feel free
+Nice work! Your completed bio should now be on the remote repo.
 
 # Pulling Changes
-If any changes happen in the remote repo that you did not happen on your local repo (e.g. if a collaborator made updates to the codebase), then the you can easily get the changes by executing the command
+If any changes were made to the remote repo that are not in your local repo (e.g. if a collaborator made updates to the codebase), then you'll want to get those before making any edits to your local repo.
+
+Lets try this out. Go back to [I2SL Onboarding repository](https://github.com/I2SL/Onboarding) and click the 'edit' pencil button (pencil) for the repository README.md. In the section titled 'Members who Completed Lesson 1' insert your name with a ✅ next to it. Then scroll down and click 'commit changes'. This is basically doing `git commit` and `git push` but on the server's end.
+
+To bring your local repo up to speed with the changes in the remote repo, execute the command
 
 ```
 git pull
-```
+``` 
 
-Lets try this out. Go back to [I2SL Onboarding repository](https://github.com/I2SL/Onboarding) and click the 'edit' pencil button (pencil) for the repository README.md. In the section title 'Members who Completed Lesson 1' insert your name with a  ✅ next to it.
-
+Great! Now your local repo and the remote repo have no discrepancies. 
 
 # Git Workflow Summary
 
