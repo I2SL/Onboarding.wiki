@@ -7,9 +7,12 @@ Welcome to the I<sup>2</sup>SL Onboarding Lessons! Here we'll walk you through s
 
 💻 [Lesson 3: I2SL Computing Cluster](https://github.com/I2SL/Onboarding/wiki/Lesson-3:-I2SL-Computing-Cluster)
 
-
-# Adding Your Member Profile to the Lab Webpage
-1. Clone the I2SL-Webpage repository `git clone `
+Once you're done with these lessons you can add your member profile to the lab's webpage by doing the following.
+1. Clone the [I2SL-Webpage repository](https://github.com/I2SL/I2SL-Website)
 2. Go to the '_members/' directory
-3. Create a new markdown file called '<firstname>-<lastname>.md'
-- include fields for yourself
+3. Create a new markdown file called '<firstname>-<lastname>.md' with the following structure
+
+```
+
+```
+4. Add a headshot of yourself in 'images/headshots/' with the filename '<firstname>-<lastname>.jpg'
