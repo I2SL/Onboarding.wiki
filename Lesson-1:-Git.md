@@ -8,7 +8,7 @@ Version control is a piece of software that tracks changes to a Git repository -
 2) It allows multiple people to submit changes to the same codebase simultaneously. 
 3) It allows you to branch your codebase into multiple renditions to introduce new features or compare competing implementations.
 
-When and how to use these functionalities will be the focus of this lesson.
+Here we'll go through how to make use of these functionalities.
 
 # The Git Terminal
 With git installed, open a Bash terminal by typing 'Git Bash' into your application search bar. You should see something like this:
