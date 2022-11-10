@@ -83,17 +83,60 @@ This means that git has seen the new file but it is not tracking it. That is, gi
 git add member_bios/<firstname>_<lastname>.txt
 ```
 
-So far, we've just told git to track this file - also called 'staging' the file for a 'commit'. A commit can be thought of as a checkpoint in the version history of the repo, kind of like a video game. If you die in a video game level then you respawn at the checkpoint. A commit is similar in that it serves as a save point for the repo that you can jump back to. By placing commits along the way of your project's codeabse development, you can choose to revert to past versions of the repo. This is particularly useful when you make a change that breaks the code but you don't know why. To 'commit' the changes you've just made to the onboarding repo with your bio text file, enter
+So far, we've just told git to track this file. To get this change on the remote repo we must also 'stage' the file for a 'commit'. A commit can be thought of as a checkpoint in the version history of the repo, kind of like a video game. If you die in a video game level then you respawn at the checkpoint. A commit is similar in that it serves as a save point for the repo that you can jump back to. As you develop your project codebase, it is important to place commits along the way. This way you can choose to revert to past versions of the repo - a particularly useful functionality when you discover that the change you made breaks the project. 
+
+To 'commit' the changes you've just made to the onboarding repo by creating your bio, enter
 
 ```
 git commit -m "<Your commit message here>"
 ``` 
 
 Commit messages should provide a brief description of the change you've made, for instance 
+
 ```
 git commit -m "added <firstname> <lastname>'s bio"
 ```
 
+Finally, we'll push this commit to the remoter repo with
 
-# Branching
+```
+git push
+```
+
+Awesome!🥳 You've just committed your bio file! Now lets actually add some of your details to it.😼
+Open up your bio in the nano text editor again with
+
+```
+nano Onboarding/<firstname>_<lastname>.txt
+```
+
+In the text editor, write a bio for yourself in the third person.(*NOTE*: This is the bio we'll be using for your lab profile on the I2SL webpage so make sure you're satisfied with it). Again, close the file with `ctrl + X` and save the changes with `Y`. Check to see what the status of the repository is now.
+
+```
+git status
+```
+
+This time you'll see that git has detected a change in a tracked file, but the file is not yet staged for a commit. So drop a commit of these new changes with 
+```
+git commit -m "updated <firstname>_<lastname>.txt bio"
+```
+
+and push the changes to the remote repo with
+
+```
+git push
+```
+
+In general, the git workflow for any project involves the following steps
+
+1. create new files in your local repo
+2. add the new files `git add  <newfilename>`
+3. modify the files
+4. commit the changes you made to the files `git commit -m "<message>"`
+5. push these changes to the remote repo `git push origin <branch>`
+6. go to step 3
+
+
+# Branching and Merging
+[Git branching and merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
 # Merge Conflicts
