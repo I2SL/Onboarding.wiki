@@ -130,10 +130,17 @@ $$
 A \odot B
 $$
 
+- Functions of continuous variables should use parentheses:
+$$ f(x) $$
+
+- Functions of discrete variables should use square brackets:
+
+$$ f[x] $$
+
 - We will use einstein summation notation for representing tensor multiplication
 
 $$ 
-   X_{i j k} Y^{j k}_{\ell} = \sum_{j,k} X_{i j k} Y^{j k }_{\ell} = Z_{i \ell}
+   X _{i j k} Y ^{j k} _{\ell} = \sum _{j, k} X_{i j k} Y _{\ell} ^{j k } = Z _{i \ell}
 $$
 
 - when do we use greek symbols? 
