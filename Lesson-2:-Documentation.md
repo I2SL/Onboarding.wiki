@@ -131,6 +131,7 @@ A \odot B
 $$
 
 - Functions of continuous variables should use parentheses:
+
 $$ f(x) $$
 
 - Functions of discrete variables should use square brackets:
