@@ -158,6 +158,6 @@ The following sections introduce more advanced git functionalities that you can 
 
 The next functionality of git that we will explore is branching
 
-# Checking Out Heads
+## Checking Out Heads
 
-# Handling Merge Conflicts
+## Handling Merge Conflicts
