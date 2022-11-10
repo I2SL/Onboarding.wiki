@@ -6,7 +6,7 @@ Version control is a piece of software that tracks changes to a Git repository -
 
 1) It allows you to revert to previous versions of your repository.
 2) It allows multiple people to submit changes to the same codebase simultaneously. 
-3) It allows you to branch your codebase into multiple renditions to explore different project solutions.
+3) It allows you to branch your codebase into multiple renditions to introduce new features or compare competing implementations.
 
 When and how to use these functionalities will be the focus of this lesson.
 
