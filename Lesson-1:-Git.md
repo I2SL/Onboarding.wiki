@@ -33,7 +33,7 @@ Feel free to play around with these!
 # Cloning a Repository
 In this lesson we'll be cloning [the I2SL onboarding repository](https://github.com/I2SL/Onboarding) so you can get familiar with git and its functionalities before starting to contribute to your project. First navigate to the directory on your computer where you wish to download the repository (note: you'll be able to delete it later so don't worry too much about where you put it). 
 
-In a separate tab, navigate to the Onboarding repository and click the green `<> Code` button on the top-right. Then copy the *https://* link that appears in the drop-down menu.
+In a separate tab, navigate to the Onboarding repository and click the green `<> Code` button on the top-right. Then copy the https:// link that appears in the drop-down menu.
 
 ![clone_repo](https://user-images.githubusercontent.com/27661861/200968653-f997f011-35f0-47e2-a61f-f11732d358a2.JPG)
 
@@ -52,7 +52,40 @@ The repository you just cloned now exists in two places:
 2) on github's servers (remote repo)
 
 The whole point of doing this is so that you can work on your local repo and 'push' (submit) changes to the shared remote repo. 
-So lets do that. In your bash command line, navigate to the folder titled 'member_certificates'.
+So lets do that. In your bash command line, enter the 'Onboarding' directory and navigate to the folder titled 'member_bios' by executing
+
+```
+cd Onboarding/member_bios
+```
+
+Once here, we'll make a new file called 'firstname_lastname.txt' with your name by running the command,
+```
+nano firstname_lastname.txt
+```
+You should see a text editor open up. Start by typing in your first and last name in the editor. Then press `ctrl + X` to close the file. The editor will ask you if you want to save your file so press `Y` to confirm.
+
+
+
+Now lets see if git has registered this new file in the repository. Lets navigate back to the head of the repo 
+```
+cd ..
+```
+and check its status 
+```
+git status
+```
+
+You should see some red text with the filename of what you just made like shown
+
+
+
+
+This means that git has seen the new file but it is not tracking it. This means that the file is 
+
+ 
+
+
+
 
 
 
