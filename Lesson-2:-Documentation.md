@@ -2,7 +2,9 @@
 
 # Developing a Codebase
 
-If you are joining a project with an already well-developed codebase, your freedom to design your project is somewhat limited. The file structure, programming languages, and dependencies are already established for you. Otherwise if you are going to be working on a new project with a blank repository, you're in luck! Here you have complete agency (with the consent of your team members) as to how the program will be designed and which languages will be used to create it. We suggest that you choose a language that you can develop quickly in, but one that is also open source to eliminate the possibility of versioning issues. For instance if you are choosing between developing in Python or Matlab, choose Python. Why? 
+If you are joining a project with an already well-developed codebase, your freedom to design your project is somewhat limited. The file structure, programming languages, and dependencies are already established for you. Otherwise if you are going to be working on a new project with a blank repository, you're in luck! Here you have complete agency (with the consent of your team members) as to how the program will be designed and which languages will be used to create it. We suggest that you choose a language that you can develop quickly in, but one that is also open source to eliminate the possibility of versioning issues. For instance if you are choosing between developing in Python or Matlab, choose Python. 
+
+Why? 
  1) It is an open-source programming language which makes it accessible and easy to update
  2) It has all the same functionality as matlab
  3) You can run your code alongside markdown blocks for better readibility (e.g. JupyterNoteboks)
