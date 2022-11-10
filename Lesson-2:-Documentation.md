@@ -1,5 +1,7 @@
 # Introduction
 
+Scientific communication has evolved beyond paper publications. Now publications can be augmented with links to working code, useable datasets, and project websites with interactivity. The incentive for capitalizing on these additional modes of scientific communication is that it makes our work more accessible, and by extension, more impactful. In this lesson, we will be going over some documentation standards and expectations for projects that will vastly enhance the accessibility of your work. You should think of your research in part as a deliverable product. In the end, we don't just publish results, we publish algorithms for people to use.
+
 # Developing a Codebase
 
 If you are joining a project with an already well-developed codebase, your freedom to design your project is somewhat limited. The file structure, programming languages, and dependencies are already established for you. Otherwise if you are going to be working on a new project with a blank repository, you're in luck! Here you have complete agency (with the consent of your team members) as to how the program will be designed and which languages will be used to create it. We suggest that you choose a language that you can develop quickly in, but one that is also open source to eliminate the possibility of versioning issues. For instance if you are choosing between developing in Python or Matlab, choose Python. 
