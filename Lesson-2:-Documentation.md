@@ -35,6 +35,7 @@ If you do choose to use Python for your project, here are a few helpful steps fo
   - `conda install JupyterNotbebook`
   - `conda install numpy`
   - `conda install matplotlib`
+  - `conda install scipy`
 - install PyCharm
 - Creating Conda environments
 
