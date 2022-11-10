@@ -15,7 +15,7 @@ With git installed, open a Bash terminal by typing 'Git Bash' into your applicat
 
 ![bash_window](https://user-images.githubusercontent.com/27661861/200966645-37b4dd7e-34d1-4773-b8b2-4e8bd33343c6.JPG)
 
-The Bash terminal uses [Unix commands](https://www.unixtutorial.org/basic-unix-commands). Below are a few basic commands that you may find useful.
+The Bash terminal uses [Unix commands](https://www.unixtutorial.org/basic-unix-commands). With them you can move through the directories in your computer, make new files, call some primitive functions, execute other applications, and do a host of other things. Below are a few basic commands that you will likely find yourself using often.
 
 ```
 ls                 # shows all files/subdirectories in the working directory
@@ -64,23 +64,20 @@ nano firstname_lastname.txt
 ```
 You should see a text editor open up. Start by typing in your first and last name in the editor. Then press `ctrl + X` to close the file. The editor will ask you if you want to save your file so press `Y` to confirm.
 
-
-
-Now lets see if git has registered this new file in the repository. Lets navigate back to the head of the repo 
+Now lets see if git has registered this new file in the repository. We'll first navigate back to the root directory of the repo 'Onboarding/' with
 ```
 cd ..
 ```
-and check its status 
+and check its status with
 ```
 git status
 ```
 
-You should see some red text with the filename of what you just made like shown
+You should see some red text with your filename in it under the heading 'Untracked files:'. 
 
+![untracked_bio](https://user-images.githubusercontent.com/27661861/200972953-e9e1d520-9702-425a-885a-94735a5171bc.JPG)
 
-
-
-This means that git has seen the new file but it is not tracking it. This means that the file is 
+This means that git has seen the new file but it is not tracking it. That is, git has not been told yet that this a file we want to apply version-control to and include in the remote repo.
 
  
 
