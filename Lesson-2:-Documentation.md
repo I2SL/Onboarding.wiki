@@ -101,6 +101,7 @@ $$
 $$
 
 - Numerical vector outer-products should be represented as a column vector times a row vector by using the transpose or dagger symbols (depending on the field of the vectors):
+
 $$ 
 \begin{align}
     &\mathbf{x} \mathbf{y}^{\intercal}\\
@@ -109,7 +110,10 @@ $$
 $$
 
 
-- inner products between functions should be represented with the $ < , > $
+- inner products between functions should be represented with angle brackets:
+
+$$ <f,g> = \int f(x)^{*} g(x) dx $$
+
 - inner products? x^Ty, x dot y, <x,y>??
 - how should we represent haddamard product? (point-wise multiplication)
 - how should we represent array indexing? Subscripts? Square brackets?
