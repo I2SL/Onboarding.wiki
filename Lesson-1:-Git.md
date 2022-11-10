@@ -10,12 +10,54 @@ Version control is a piece of software that tracks changes to a Git repository -
 
 When and how to use these functionalities will be the focus of this lesson.
 
-# Opening a Git Terminal
-With git installed, open a bash terminal by typing 'Git Bash' into your application search bar. You should see something like this,
+# The Git Terminal
+With git installed, open a Bash terminal by typing 'Git Bash' into your application search bar. You should see something like this,
+
 ![bash_window](https://user-images.githubusercontent.com/27661861/200966645-37b4dd7e-34d1-4773-b8b2-4e8bd33343c6.JPG)
 
+The Bash terminal uses [Unix commands](https://www.unixtutorial.org/basic-unix-commands). Below are a few basic commands that you may find useful.
 
-# Cloning your Project Repository
+```
+ls                 # shows all files/subdirectories in the working directory
+cd my_directory/   # enters the directory 'my_directory'
+cd ..              # goes to the parent directory
+mkdir new_dir      # makes a new directory called 'new_dir' in the working directory
+rm my_file.xxx     # removes the file 'my_file.xxx' from the working directory
+rm my_*            # removes all files whose names match the prefix 'my_' from the working directory
+rm -r my_directory # recursively removes all files in the directory and the directory itself
+echo "hello world" # prints 'hello world'
+```
+
+Feel free to play around with these!
+
+# Cloning a Repository
+In this lesson we'll be cloning [the I2SL onboarding repository](https://github.com/I2SL/Onboarding) so you can get familiar with git and its functionalities before starting to contribute to your project. First navigate to the directory on your computer where you wish to download the repository (note: you'll be able to delete it later so don't worry too much about where you put it). 
+
+In a separate tab, navigate to the Onboarding repository and click the green `<> Code` button on the top-right. Then copy the *https://* link that appears in the drop-down menu.
+
+![clone_repo](https://user-images.githubusercontent.com/27661861/200968653-f997f011-35f0-47e2-a61f-f11732d358a2.JPG)
+
+Going back to your open bash terminal, run the following command by pasting the link in the command line
+```
+git clone https://github.com/I2SL/Onboarding.git
+```
+
+Great! Now you have a local copy of the onboarding repository downloaded to your local machine! 😄 
+Time to mess around with it.
+
 # Pulling, Editing, and Pushing
+The repository you just cloned now exists in two places:
+
+1) on your machine (local repo)
+2) on github's servers (remote repo)
+
+The whole point of doing this is so that you can work on your local repo and 'push' (submit) changes to the shared remote repo. 
+So lets do that. In your bash command line, navigate to the folder titled 'member_certificates'.
+
+
+
+As someone who can now manipulate the onboarding repository both on your local machine and on the 
+
+
 # Branching
 # Merge Conflicts
