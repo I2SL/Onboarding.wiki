@@ -28,10 +28,10 @@ As a general text editor, we recommend [Atom](https://atom.io/)
 
 for JetBrains has several really nice few really great IDE's for 
 
-If you do choose to use Python for your project, here are a few helpful steps for getting things If so,
-
+If you do choose to use Python for your project, here are a few helpful steps for getting started
 
 - install [conda](https://conda.io/projects/conda/en/latest/user-guide/install/index.html)
+- open a conda terminal and install the following python packages
   - `conda install JupyterNotbebook`
   - `conda install numpy`
   - `conda install matplotlib`
