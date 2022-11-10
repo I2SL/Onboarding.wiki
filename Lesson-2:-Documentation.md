@@ -89,13 +89,13 @@ $$ \mathbf{x} = [x_1, x_2, ..., x_n]^{T} $$
 
 Incorrect ❌ 
 
-$$  \vec{x} = [x_1, x_2, ..., x_n]^{T}$$
+$$  \vec{x} = [x_1, x_2, ..., x_n]^{\intercal}$$
 
 - Numerical vector inner-products should be represented as a row vector times a column vector by using the transpose or dagger symbols (depending on the field of the vectors):
 
 $$ 
 \begin{align}
-    &\mathbf{x}^{T} \mathbf{y}\\
+    &\mathbf{x}^{\intercal} \mathbf{y}\\
     &\mathbf{x}^{\dagger} \mathbf{y}
 \end{align}
 $$
@@ -103,7 +103,7 @@ $$
 - Numerical vector outer-products should be represented as a column vector times a row vector by using the transpose or dagger symbols (depending on the field of the vectors):
 $$ 
 \begin{align}
-    &\mathbf{x} \mathbf{y}^{T}\\
+    &\mathbf{x} \mathbf{y}^{\intercal}\\
     &\mathbf{x} \mathbf{y}^{\dagger}
 \end{align}
 $$
