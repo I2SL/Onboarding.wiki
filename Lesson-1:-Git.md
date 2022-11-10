@@ -126,8 +126,10 @@ and push the changes to the remote repo with
 ```
 git push
 ```
+You're all done!
 
-In general, the git workflow for any project involves the following steps
+
+In general, the git workflow for any project can be summarized with in the following steps
 
 1. create new files in your local repo
 2. add the new files `git add  <newfilename>`
@@ -139,4 +141,5 @@ In general, the git workflow for any project involves the following steps
 
 # Branching and Merging
 [Git branching and merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
+
 # Merge Conflicts
