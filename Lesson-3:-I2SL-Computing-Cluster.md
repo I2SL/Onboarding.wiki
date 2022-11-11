@@ -335,7 +335,6 @@ qdel *JOBID*
 ```
 
 ## EXAMPLES
-=====
 A simple job :
 ```
 #!/bin/bash
