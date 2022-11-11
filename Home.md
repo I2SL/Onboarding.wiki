@@ -32,6 +32,7 @@ Your bio goes here!
 
 Sample:
 ```
+---
 name: John Doe
 image: images/headshots/john-doe.jpg
 description: Professor
@@ -42,5 +43,6 @@ links:
   email: johndoe@somewhere.edu
   orcid: 0000-0000-0000-0000
 ---
+
 I am as basic as they come. 
 ```
