@@ -34,8 +34,8 @@ Sample:
 ```
 name: John Doe
 image: images/headshots/john-doe.jpg
-description: Researcher
-role: masters
+description: Professor
+role: pi
 status: current
 links:
   github: JohnDoe
