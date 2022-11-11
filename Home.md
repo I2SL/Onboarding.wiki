@@ -10,9 +10,21 @@ Welcome to the I<sup>2</sup>SL Onboarding Lessons! Here we'll walk you through s
 Once you're done with these lessons you can add your member profile to the lab's webpage by doing the following.
 1. Clone the [I2SL-Webpage repository](https://github.com/I2SL/I2SL-Website)
 2. Go to the '_members/' directory
-3. Create a new markdown file called '<firstname>-<lastname>.md' with the following structure
+3. Create a new markdown file called '\<firstname\>-\<lastname\>.md' with the following structure
 
 ```
+---
+name: <Firstname> <Lastname>
+image: images/headshots/<firstname>-<lastname>.jpg
+description: [Professor, 
+role: [pi, admin, postdoc, phd, masters, undergrad]  <-- pick one
+status: [current, former]                <--- pick one
+links:
+  orcid: [your orcid id #]
+  email: your_email@example.edu
+---
+
+Your bio goes here!
 
 ```
-4. Add a headshot of yourself in 'images/headshots/' with the filename '<firstname>-<lastname>.jpg'
+4. Add a headshot of yourself in 'images/headshots/' with the filename '\<firstname\>-\<lastname\>.jpg'
