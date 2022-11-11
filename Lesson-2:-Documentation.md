@@ -148,10 +148,10 @@ $$
     - Generally for non-variable scalars
     - Probability distribution parameters
 - Common probability letters:
-	- \mu denotes mean
-	- \Sigma denotes covariance matrix
-	- \sigma denotes standard deviation
-	- \sigma^2 denotes variance
+	- $\matnbf{\mu}$ denotes mean
+	- $\Sigma$ denotes covariance matrix
+	- $\sigma$ denotes standard deviation
+	- $\sigma^2$ denotes variance
 
 
 
