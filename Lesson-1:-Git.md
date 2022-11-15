@@ -34,7 +34,7 @@ Feel free to play around with these!
 In this lesson we'll be cloning this repository so you can get familiar with git and its functionalities before starting to build out your project. First, navigate to the directory on your computer where you wish to download the repository by executing the following in your bash terminal:
 
 ```
-cd <my/desired/directory>
+cd my/desired/directory
 ```
 
 (*NOTE*: You'll be able to delete it later so don't worry too much about where you put it). 
@@ -65,7 +65,7 @@ In your bash command line, enter the 'Onboarding' directory and navigate to the 
 cd Onboarding/member_bios
 ```
 
-Once here, we'll make a new markdown file called '<firstname>-<lastname>.md' (e.g. 'john-doe.md') with your name in it by running the command:
+Once here, we'll make a new markdown file called '< firstname >-< lastname >.md' (e.g. 'john-doe.md') with your name in it by running the command:
 
 ```
 nano <firstname>-<lastname>.md
