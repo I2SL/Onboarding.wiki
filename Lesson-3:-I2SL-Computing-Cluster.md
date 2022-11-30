@@ -37,8 +37,17 @@ echo "hello world" # prints 'hello world'
 
 # Transferring Files
 
-The PuTTY installation automatically provides a supporting application called PuTTY Secure Copy client `pscp.exe`. This is a command line application that will allow us to transfer files to and from the cluster and your local machine. To do so, type in the command,
-`pscp -P 22 username@dhs.i2sl.optics.arizona.edu:/target_director`
+The PuTTY installation automatically provides a supporting application called PuTTY Secure Copy client `pscp.exe`. This is a command line application that will allow us to transfer files to and from the cluster and your local machine. 
+
+To transfer files from your computer to the cluster, open a terminal on your computer and type in the command:
+```
+pscp -P 22 username@dhs.i2sl.optics.arizona.edu:/
+```
+
+To transfer files from the cluster to your computer, open a terminal on your computer and type in the command:
+```
+pscp -P 22 username@dhs.i2sl.optics.arizona.edu:/
+```
 
 
 
