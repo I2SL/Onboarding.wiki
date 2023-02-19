@@ -37,7 +37,9 @@ echo "hello world" # prints 'hello world'
 
 # Transferring Files
 
-The PuTTY installation automatically provides a supporting application called PuTTY Secure Copy client `pscp.exe`. This is a command line application that will allow us to transfer files to and from the cluster and your local machine. 
+To transfer files between the lab cluster and your local machine we recommend downloading [WinSCP](https://winscp.net/eng/index.php) (for Windows machines only). This software offers a GUI wherein you can simultaneously look at the files on your local machine and on the cluster. Transferring files becomes as simple as dragging and dropping. 
+
+ALternatively, your PuTTY installation automatically provides a supporting application called PuTTY Secure Copy client `pscp.exe`. This is a command line application that will allow us to transfer files to and from the cluster and your local machine. 
 
 To transfer files from your computer to the cluster, open a terminal on your computer and type in the command:
 ```
