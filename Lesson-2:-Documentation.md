@@ -154,4 +154,7 @@ $$
 	- $\sigma^2$ denotes variance
 
 
-
+# Making Figures
+There are tons of resources on how to make good scientific figures. Here are a few for your convenience:
+- [Designing Effective Scientific Figures](https://bioinformatics-core-shared-training.github.io/effective-figure-design/)
+-[Ten Simple Rules for Better Figures](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833)
