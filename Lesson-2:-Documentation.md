@@ -138,11 +138,12 @@ $$ f(x) $$
 
 $$ f[x] $$
 
-- We will use einstein summation notation for representing tensor multiplication
+- We will use Einstein summation notation for representing tensor multiplication
 
 $$ 
-   X _{i j k} Y ^{j k} _{\ell} = \sum _{j, k} X_{i j k} Y _{\ell} ^{j k } = Z _{i \ell}
+   X _{i j k} Y ^{j k} _{\ell} = \sum _{j k}  X _{i j k} Y _{\ell} ^{j k} = Z _{i \ell}
 $$
+
 
 - when do we use greek symbols? 
     - Generally for non-variable scalars
@@ -158,4 +159,4 @@ $$
 There are tons of resources on how to make good scientific figures. Below are a few for your convenience:
 - *Make sure you prioritize saving figure in .SVG (scalable vector graphic) format*. This filetype is not a pixel-based graphic (like .PNG or .JPG) but vector-based graphic (written in XML language). Therefore it does not pixelate when you zoom. Instead it is infinitely resolved. Saving your figures in this way ensures that your digital publications are of the highest quality. 
 - [Designing Effective Scientific Figures](https://bioinformatics-core-shared-training.github.io/effective-figure-design/)
--[Ten Simple Rules for Better Figures](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833)
+- [Ten Simple Rules for Better Figures](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833)
